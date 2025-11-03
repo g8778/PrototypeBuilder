@@ -1,0 +1,123 @@
+This is an excellent step. Since you are using an external generative AI tool to build the code, the key is to be extremely specific about the structure, the UI/UX requirements, and the logic—especially the reliability features needed for the Mela.
+
+Here is the complete, detailed prompt you should use to generate the working frontend for the **Gamified Heritage Map (The Heritage Trail) MVP**.
+
+-----
+
+## Complete Prompt for Frontend Generation
+
+**Goal:** Create a complete, production-ready, highly interactive **Progressive Web Application (PWA) frontend** for a Gamified Heritage Map. The project must be a Minimum Viable Product (MVP) that is reliable for demonstration at a science and technology fair, showcasing innovative Geographical Information Systems (GIS) and superior User Experience (UX).
+
+### 1\. Technical Stack and Libraries
+
+The project must be built using the following stack:
+
+  * **HTML5, CSS3 (Modern/Clean look), and Vanilla JavaScript (ES6).**
+  * **Mapping Library:** **Leaflet.js** (latest version) for all map rendering and marker handling. Use default OpenStreetMap base tiles.
+  * **Data Management:** All map points must be loaded from a separate **`monuments.geojson`** file. All quiz data must be loaded from a **`quizData.js`** object.
+  * **Responsiveness:** The layout must be **Mobile-First** and function seamlessly on small and large screens.
+
+### 2\. UI/UX Design Mandate (The "Best" UI/UX)
+
+The user interface must be designed for rapid engagement and clarity in a high-traffic exhibition setting.
+
+1.  **Visual Aesthetic:** Minimalist, clean, and modern. Use a color palette (e.g., deep blue/green for map features, high-contrast white/yellow for text and score) to reflect a high-quality educational application.
+2.  **Persistent Scoring System:** A floating, highly visible badge (e.g., in the top right corner) must display the user's **"Culture Quotient"** score. This score must remain visible even when a quiz modal is open. Start score is 0.
+3.  **Map Markers:** Use custom, visually distinct marker icons (e.g., a small temple icon or historical pin) instead of default Leaflet pins. Markers must be large enough to be easily tapped on a mobile screen.
+4.  **Quiz Modal (The Card Pattern):** When a marker is clicked, a full-screen or prominent modal/card must appear *over* the map (the map should dim slightly). This modal must contain:
+      * The monument name and a short description.
+      * The multiple-choice question.
+      * Four clear, tappable buttons for the answers.
+
+### 3\. Gamification Logic and Feedback Loops
+
+The interaction must be immediate and rewarding to emphasize the "Gamified" aspect.
+
+1.  **Correct Answer Feedback:** If the correct answer button is clicked:
+      * The button must briefly flash **Green**.
+      * The "Culture Quotient" score must be updated instantly (e.g., **+100 points**).
+      * A short, fun cultural fact related to the answer (sourced from the `quizData.js` file) should appear below the question.
+      * The button should be disabled, and a "Return to Map" button should appear.
+2.  **Incorrect Answer Feedback:** If an incorrect answer is clicked:
+      * The button must briefly flash **Red**.
+      * The correct answer button must be highlighted **Green**.
+      * The score **must not change**.
+      * A "Return to Map" button should appear.
+3.  **One-Time Quiz:** Markers that have already been clicked and completed should visually change (e.g., change color to grey or gold) and clicking them again should show the result, but not allow the user to retake the quiz or earn more points.
+
+### 4\. Critical PWA Reliability Setup
+
+The application must be configured for exhibition reliability:
+
+1.  **Service Worker (Offline Access):** Generate a complete **`sw.js`** file. This file must cache the core HTML, CSS, JavaScript, Leaflet library files, the map tiles (to the extent possible with Leaflet/OSM), the GeoJSON data, and the quiz data. The goal is 100% functionality even if the network is disconnected after the initial load.
+2.  **Web App Manifest (Installability):** Generate a complete **`manifest.json`** file, including a representative icon, name ("Heritage Trail"), start URL, and `display: "standalone"`.
+
+### 5\. Data Structure & Examples
+
+Use the following specific data structure for the MVP. This data is for the region of Madhya Pradesh.
+
+**A. `monuments.geojson` (GeoJSON file for map markers)**
+
+The file structure must contain the coordinates and a `quizId` property to link to the separate quiz data.
+
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [77.4126, 23.2599] }, 
+      "properties": {
+        "title": "Bhopal Heritage Site",
+        "description": "A historic fort near the heart of the city.",
+        "quizId": "MP_CUISINE_Q1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [75.8577, 22.7196] }, 
+      "properties": {
+        "title": "Indore Heritage Structure",
+        "description": "An architectural marvel from the Holkar dynasty.",
+        "quizId": "MP_FESTIVAL_Q2"
+      }
+    }
+  ]
+}
+```
+
+**B. `quizData.js` (JavaScript object for quiz content)**
+
+The file must contain a JavaScript object defining the questions, options, correct answers, and fun facts.
+
+```javascript
+const quizData = {
+    "MP_CUISINE_Q1": {
+        "question": "Which famous street food from Madhya Pradesh is made from grated and spiced corn?",
+        "options":,
+        "answer": "Bhuttey Ke Kees",
+        "fact": "Bhuttey Ke Kees is a popular specialty from Indore, celebrated for its unique savory taste!",
+        "points": 100
+    },
+    "MP_FESTIVAL_Q2": {
+        "question": "Which major festival is celebrated in parts of Madhya Pradesh to mark the victory of good over evil?",
+        "options":,
+        "answer": "Dussehra",
+        "fact": "Dussehra is celebrated across MP with great fervor, involving processions and local events.",
+        "points": 100
+    }
+    // Add more quiz data entries here following the same structure
+};
+```
+
+### 6\. Required File Outputs
+
+Generate the complete, commented code for the following five files:
+
+1.  **`index.html`**: Main structure, includes Leaflet CSS/JS, links all local files, and sets up the PWA Manifest.
+2.  **`style.css`**: Complete styling for the map, score badge, quiz modal, and feedback animations (Green/Red flashes).
+3.  **`script.js`**: Core logic for initializing the map, loading GeoJSON, handling marker clicks, processing quiz logic, updating the score, and managing the one-time quiz functionality.
+4.  **`manifest.json`**: Complete PWA configuration file.
+5.  **`sw.js`**: Complete Service Worker file to cache all necessary assets for offline access.
+
+**Crucial Instruction:** Ensure all code for map initialization, marker loading, and quiz handling is placed inside the **`script.js`** file for clean organization. Use the provided GeoJSON and JavaScript data structures exactly.
