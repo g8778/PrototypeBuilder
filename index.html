@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Heritage Trail - Gamified Heritage Map of Madhya Pradesh">
-    <meta name="theme-color" content="#1e5f74">
+    <meta name="description" content="RICH CULTURE - Mera Madhya Pradesh | Gamified Heritage Map">
+    <meta name="theme-color" content="#d35400">
     
-    <title>Heritage Trail - Madhya Pradesh</title>
+    <title>RICH CULTURE - Mera Madhya Pradesh</title>
     
     <!-- PWA Manifest -->
     <link rel="manifest" href="manifest.json">
@@ -23,6 +23,14 @@
     <link rel="icon" type="image/png" href="icon-192.png">
 </head>
 <body>
+    <!-- App Header with Branding -->
+    <header id="app-header">
+        <div class="header-content">
+            <h1 class="brand-title">RICH CULTURE</h1>
+            <p class="brand-subtitle">Mera Madhya Pradesh</p>
+        </div>
+    </header>
+
     <!-- Culture Quotient Score Badge (Persistent) -->
     <div id="score-badge">
         <div class="score-title">Culture Quotient</div>
@@ -35,6 +43,10 @@
     <!-- Quiz Modal (Initially Hidden) -->
     <div id="quiz-modal" class="modal-overlay">
         <div class="modal-content">
+            <div class="monument-image-container" id="monument-image-container">
+                <img id="monument-image" src="" alt="Monument">
+            </div>
+            
             <div class="modal-header">
                 <h2 id="monument-title">Monument Name</h2>
                 <p id="monument-description">Monument description goes here</p>

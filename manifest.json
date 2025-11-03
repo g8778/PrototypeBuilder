@@ -1,11 +1,11 @@
 {
-  "name": "Heritage Trail - Madhya Pradesh",
-  "short_name": "Heritage Trail",
-  "description": "Gamified Heritage Map of Madhya Pradesh - Explore cultural monuments through interactive quizzes",
+  "name": "RICH CULTURE - Mera Madhya Pradesh",
+  "short_name": "RICH CULTURE",
+  "description": "Explore Madhya Pradesh's rich cultural heritage through an interactive gamified map experience",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1e5f74",
-  "theme_color": "#1e5f74",
+  "background_color": "#d35400",
+  "theme_color": "#d35400",
   "orientation": "any",
   "icons": [
     {

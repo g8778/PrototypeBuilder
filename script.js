@@ -95,6 +95,11 @@ function openQuiz(properties) {
     
     const isCompleted = completedQuizzes.has(quizId);
     
+    // Load monument image
+    const monumentImage = document.getElementById('monument-image');
+    monumentImage.src = `monuments/${quizId}.jpg`;
+    monumentImage.alt = properties.title;
+    
     // Populate modal content
     document.getElementById('monument-title').textContent = properties.title;
     document.getElementById('monument-description').textContent = properties.description;

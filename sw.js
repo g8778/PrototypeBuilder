@@ -1,9 +1,9 @@
 // ===============================================
-// Heritage Trail - Service Worker
-// Handles offline caching for PWA functionality
+// RICH CULTURE - Mera Madhya Pradesh
+// Service Worker - Handles offline caching for PWA
 // ===============================================
 
-const CACHE_NAME = 'heritage-trail-v1';
+const CACHE_NAME = 'rich-culture-v2';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -14,6 +14,21 @@ const urlsToCache = [
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
+  '/monuments/MP_CUISINE_Q1.jpg',
+  '/monuments/MP_FESTIVAL_Q2.jpg',
+  '/monuments/MP_ARCHITECTURE_Q3.jpg',
+  '/monuments/MP_NATURE_Q4.jpg',
+  '/monuments/MP_HISTORY_Q5.jpg',
+  '/monuments/MP_BUDDHIST_Q6.jpg',
+  '/monuments/MP_CULTURE_Q7.jpg',
+  '/monuments/MP_RELIGION_Q8.jpg',
+  '/monuments/MP_UJJAIN_Q9.jpg',
+  '/monuments/MP_OMKAR_Q10.jpg',
+  '/monuments/MP_BHIMBETKA_Q11.jpg',
+  '/monuments/MP_ORCHHA_Q12.jpg',
+  '/monuments/MP_DURGAVATI_Q13.jpg',
+  '/monuments/MP_BHOJPUR_Q14.jpg',
+  '/monuments/MP_TANSEN_Q15.jpg',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'
 ];

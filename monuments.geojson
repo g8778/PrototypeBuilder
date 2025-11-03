@@ -8,9 +8,10 @@
         "coordinates": [77.4126, 23.2599] 
       }, 
       "properties": {
-        "title": "Bhopal Heritage Site",
-        "description": "A historic fort near the heart of the city.",
-        "quizId": "MP_CUISINE_Q1"
+        "title": "Taj-ul-Masajid, Bhopal",
+        "description": "One of Asia's largest mosques with stunning pink facades and white domes.",
+        "quizId": "MP_CUISINE_Q1",
+        "imageKeyword": "taj ul masajid bhopal mosque"
       }
     },
     {
@@ -20,21 +21,23 @@
         "coordinates": [75.8577, 22.7196] 
       }, 
       "properties": {
-        "title": "Indore Heritage Structure",
-        "description": "An architectural marvel from the Holkar dynasty.",
-        "quizId": "MP_FESTIVAL_Q2"
+        "title": "Rajwada Palace, Indore",
+        "description": "Historic seven-storied palace of the Holkar dynasty, blending Maratha and Mughal architecture.",
+        "quizId": "MP_FESTIVAL_Q2",
+        "imageKeyword": "rajwada palace indore"
       }
     },
     {
       "type": "Feature",
       "geometry": { 
         "type": "Point", 
-        "coordinates": [78.1828, 25.9575] 
+        "coordinates": [79.9199, 25.2820] 
       }, 
       "properties": {
         "title": "Khajuraho Temple Complex",
-        "description": "UNESCO World Heritage Site famous for intricate temple architecture.",
-        "quizId": "MP_ARCHITECTURE_Q3"
+        "description": "UNESCO World Heritage Site famous for intricate temple architecture and stunning sculptures.",
+        "quizId": "MP_ARCHITECTURE_Q3",
+        "imageKeyword": "khajuraho temple complex"
       }
     },
     {
@@ -44,57 +47,153 @@
         "coordinates": [79.9192, 23.1815] 
       }, 
       "properties": {
-        "title": "Jabalpur Cultural Center",
-        "description": "Gateway to the marble rocks and historic sites.",
-        "quizId": "MP_NATURE_Q4"
+        "title": "Marble Rocks, Bhedaghat",
+        "description": "Spectacular marble rock formations along the Narmada River near Jabalpur.",
+        "quizId": "MP_NATURE_Q4",
+        "imageKeyword": "marble rocks bhedaghat"
       }
     },
     {
       "type": "Feature",
       "geometry": { 
         "type": "Point", 
-        "coordinates": [78.7379, 22.7520] 
+        "coordinates": [78.1828, 26.2183] 
       }, 
       "properties": {
         "title": "Gwalior Fort",
-        "description": "One of the most impregnable fortresses in India.",
-        "quizId": "MP_HISTORY_Q5"
+        "description": "One of the most impregnable fortresses in India with 1000 years of history.",
+        "quizId": "MP_HISTORY_Q5",
+        "imageKeyword": "gwalior fort madhya pradesh"
       }
     },
     {
       "type": "Feature",
       "geometry": { 
         "type": "Point", 
-        "coordinates": [77.7064, 22.9734] 
+        "coordinates": [77.7064, 23.4793] 
       }, 
       "properties": {
         "title": "Sanchi Stupa",
-        "description": "Ancient Buddhist monument and UNESCO World Heritage Site.",
-        "quizId": "MP_BUDDHIST_Q6"
+        "description": "Ancient Buddhist monument from 3rd century BCE, a UNESCO World Heritage Site.",
+        "quizId": "MP_BUDDHIST_Q6",
+        "imageKeyword": "sanchi stupa buddhist monument"
       }
     },
     {
       "type": "Feature",
       "geometry": { 
         "type": "Point", 
-        "coordinates": [75.3433, 19.8763] 
+        "coordinates": [75.3433, 22.3596] 
       }, 
       "properties": {
         "title": "Mandu Fort City",
-        "description": "Historic city with Afghan architectural splendor.",
-        "quizId": "MP_CULTURE_Q7"
+        "description": "Historic hilltop city with Afghan architectural splendor and romantic legends.",
+        "quizId": "MP_CULTURE_Q7",
+        "imageKeyword": "mandu fort jahaz mahal"
       }
     },
     {
       "type": "Feature",
       "geometry": { 
         "type": "Point", 
-        "coordinates": [81.9381, 25.2138] 
+        "coordinates": [80.7659, 24.4688] 
       }, 
       "properties": {
-        "title": "Maihar Temple",
-        "description": "Famous Sharda Devi temple atop a hill.",
-        "quizId": "MP_RELIGION_Q8"
+        "title": "Sharda Devi Temple, Maihar",
+        "description": "Famous hilltop temple dedicated to Goddess Sharda, with 1063 steps.",
+        "quizId": "MP_RELIGION_Q8",
+        "imageKeyword": "maihar temple sharda devi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [75.7885, 23.1765] 
+      }, 
+      "properties": {
+        "title": "Mahakaleshwar Temple, Ujjain",
+        "description": "One of the 12 Jyotirlingas, a sacred Hindu temple dedicated to Lord Shiva.",
+        "quizId": "MP_UJJAIN_Q9",
+        "imageKeyword": "mahakaleshwar temple ujjain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [76.1514, 22.2397] 
+      }, 
+      "properties": {
+        "title": "Omkareshwar Jyotirlinga",
+        "description": "Sacred island temple on the Narmada River, shaped like the Hindu symbol 'Om'.",
+        "quizId": "MP_OMKAR_Q10",
+        "imageKeyword": "omkareshwar temple jyotirlinga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [77.6082, 22.9244] 
+      }, 
+      "properties": {
+        "title": "Bhimbetka Rock Shelters",
+        "description": "UNESCO site with prehistoric cave paintings dating back 30,000 years.",
+        "quizId": "MP_BHIMBETKA_Q11",
+        "imageKeyword": "bhimbetka rock shelters cave paintings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [78.6419, 25.3520] 
+      }, 
+      "properties": {
+        "title": "Orchha Fort Complex",
+        "description": "Medieval fort and palaces on an island on the Betwa River.",
+        "quizId": "MP_ORCHHA_Q12",
+        "imageKeyword": "orchha fort complex palaces"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [79.4812, 23.8388] 
+      }, 
+      "properties": {
+        "title": "Rani Durgavati Museum, Jabalpur",
+        "description": "Memorial dedicated to brave Queen Rani Durgavati who fought against the Mughals.",
+        "quizId": "MP_DURGAVATI_Q13",
+        "imageKeyword": "rani durgavati fort jabalpur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [77.6560, 23.2861] 
+      }, 
+      "properties": {
+        "title": "Bhojpur Temple",
+        "description": "11th-century incomplete temple with one of India's tallest Shiva lingams.",
+        "quizId": "MP_BHOJPUR_Q14",
+        "imageKeyword": "bhojpur temple shiva lingam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [78.7310, 24.7471] 
+      }, 
+      "properties": {
+        "title": "Tansen's Tomb, Gwalior",
+        "description": "Mausoleum of the legendary musician Tansen, one of Akbar's Navratnas.",
+        "quizId": "MP_TANSEN_Q15",
+        "imageKeyword": "tansen tomb gwalior"
       }
     }
   ]
