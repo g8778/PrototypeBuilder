@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [77.4126, 23.2599] 
+      }, 
+      "properties": {
+        "title": "Bhopal Heritage Site",
+        "description": "A historic fort near the heart of the city.",
+        "quizId": "MP_CUISINE_Q1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [75.8577, 22.7196] 
+      }, 
+      "properties": {
+        "title": "Indore Heritage Structure",
+        "description": "An architectural marvel from the Holkar dynasty.",
+        "quizId": "MP_FESTIVAL_Q2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [78.1828, 25.9575] 
+      }, 
+      "properties": {
+        "title": "Khajuraho Temple Complex",
+        "description": "UNESCO World Heritage Site famous for intricate temple architecture.",
+        "quizId": "MP_ARCHITECTURE_Q3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [79.9192, 23.1815] 
+      }, 
+      "properties": {
+        "title": "Jabalpur Cultural Center",
+        "description": "Gateway to the marble rocks and historic sites.",
+        "quizId": "MP_NATURE_Q4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [78.7379, 22.7520] 
+      }, 
+      "properties": {
+        "title": "Gwalior Fort",
+        "description": "One of the most impregnable fortresses in India.",
+        "quizId": "MP_HISTORY_Q5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [77.7064, 22.9734] 
+      }, 
+      "properties": {
+        "title": "Sanchi Stupa",
+        "description": "Ancient Buddhist monument and UNESCO World Heritage Site.",
+        "quizId": "MP_BUDDHIST_Q6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [75.3433, 19.8763] 
+      }, 
+      "properties": {
+        "title": "Mandu Fort City",
+        "description": "Historic city with Afghan architectural splendor.",
+        "quizId": "MP_CULTURE_Q7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { 
+        "type": "Point", 
+        "coordinates": [81.9381, 25.2138] 
+      }, 
+      "properties": {
+        "title": "Maihar Temple",
+        "description": "Famous Sharda Devi temple atop a hill.",
+        "quizId": "MP_RELIGION_Q8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Heritage Trail - Madhya Pradesh",
+  "short_name": "Heritage Trail",
+  "description": "Gamified Heritage Map of Madhya Pradesh - Explore cultural monuments through interactive quizzes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e5f74",
+  "theme_color": "#1e5f74",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "travel", "games"],
+  "screenshots": [],
+  "scope": "/",
+  "lang": "en-US"
+}
